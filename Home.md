@@ -31,7 +31,8 @@ The migration to new name 'nlpo3' and new build workflow is almost complete.
   - with helper scripts in: build_tools/github/
 - To start the build process:
   - make changes in nlpo3-python directory AND put "[cd build]" in commit message when push or make pull request
+  - or it can be start manually in Actions menu
 - To start the build process AND publish the wheels to PyPI:
   - create release in GitHub
-  - if the entire build is successful, wheels will be published to PyPI using `PYPI_API_TOKEN`
+  - if the entire build is successful, wheels will be automatically published to PyPI using `PYPI_API_TOKEN`
 - Currently disabled PyPy37 builds as it sometimes fails on Windows and Linux
