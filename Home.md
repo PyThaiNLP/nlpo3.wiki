@@ -23,8 +23,10 @@ The migration to new name 'nlpo3' and new build workflow is almost complete.
 - Node.js binding
   - project directory: nlpo3-nodejs
   - package name in Cargo.toml: nlpo3-nodejs
-  - distribution name on npmjs.com: (not yet - plan to use nlpo3 as well)
-  - To use: after build, copy nlpo3 directory to Node project
+  - distribution name on npmjs.com: nlpo3
+    - STILL EXPERIMENTAL - the binary is very likely not working with non-macOS platform
+    - https://www.npmjs.com/package/nlpo3
+  - To use: for now, after build, copy nlpo3 directory to Node project
 
 ## Python build wheel workflow
 - GitHub Actions: .github/workflows/build-python-wheels.yml
